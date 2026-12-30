@@ -1,0 +1,40 @@
+body{
+padding: 0px;
+margin: 0px;
+}
+
+.main1Page {
+background-color: rgb(0, 0, 0);
+width: 100vw;
+height: 100vh;
+}
+.logomain{
+    width: 60px;
+    padding: 10px;
+    margin-top: 30px;
+    margin-left: 10px;
+}
+.leftbar{
+    border: 2px;
+    float: left;
+    width: 40px;
+
+}
+.Upgradebot{
+color:bisque;
+border: 1px solid bisque;
+padding: 3px;
+width: 74px;
+text-align: center;
+border-radius: 50px;
+font-size: small;
+margin-left: 5px;
+margin-top: -10px;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+.homeicon, .searcicon, .moviesicon,.tvicon,.profileicon,.categoryicon,.sportsicon{
+    color: azure;
+    padding: 5px;
+    margin-left:10pxf ;
+}

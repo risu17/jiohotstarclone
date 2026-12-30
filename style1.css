@@ -1,0 +1,53 @@
+body{
+padding: 0px;
+margin: 0px;
+}
+
+.main1Page {
+background-color: rgb(0, 0, 0);
+width: 100vw;
+height: 100vh;
+}
+.logomain{
+    width: 60px;
+    padding: 10px;
+    margin-top: 30px;
+    margin-left: 10px;
+
+}
+.selectPage{
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    font-family: Inter, sans-serif;
+
+}
+.editPage{
+    color: white;
+    float: right;
+    margin-right: 30px;
+    margin-top: -27px;
+}
+.mainprofile-pic{
+    border: 1px;
+    border-radius: 50%;
+    width: 150px;
+   margin-top: 200px;
+   margin-left: 480px;
+}
+.kidsprofile-pic{
+    border: 1px;
+    border-radius: 50%;
+    width: 150px;
+   margin-top: -200px;
+   margin-bottom: 20px;
+   margin-left: 700px;
+}
+.add-pic{
+    border:  1px;
+    border-radius: 50%;
+    width: 150px;
+   margin-top: -200px;
+   margin-bottom: 30px;
+   margin-left: 920px;
+}
