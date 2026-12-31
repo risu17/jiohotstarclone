@@ -6,7 +6,7 @@ margin: 0px;
 .main1Page {
 background-color: rgb(0, 0, 0);
 width: 100vw;
-height: 200vh;
+height: 300vh;
 }
 .logomain{
     width: 60px;
@@ -18,7 +18,11 @@ height: 200vh;
     border: 2px;
     float: left;
     width: 10%;
-    position: sticky;   
+    position: sticky; 
+    top: 0;
+    overflow: hidden; 
+            
+    
 }
 
 .rightbar{
@@ -77,20 +81,70 @@ font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans
 .continueWatching{
     font-size: 20px;
 }
+
 .vediosforcontinuewatching{
 width: 200px;
 display: flex;
+transition: transform 0.3s; 
+
+}
+.vediosforcontinuewatching1:hover {
+    transform: scale(1.1);    
+   
+    
+}
+.vediosforcontinuewatching a {
+    transition: transform 0.3s;
+}
+
+.vediosforcontinuewatching a:hover {
+    transform: scale(1.1);
+    
+   
 }
 .vediosforcontinuewatching1{
     width: 260px;
     border: 1px;
     border-radius: 10px;
     padding: 5px;
-    text-decoration: none;
+   
     
 }
+/* this is code for text we use in link with link to describe the respective vedio */
+a{
+    text-decoration: none;
 
-.text-for-vedio-continuewatching{
-  font-family: 'Courier New', Courier, monospace;  
 }
+.text-for-vedio-continuewatching{
+  font-family: Inter, sans-serif; 
+  color: aliceblue;
+  margin: 2px;
+ 
+}
+.subtittle-for-continuewathching{
+    opacity: 60px;
+    color: gray;
+}
+.fa-solid fa-circle{
+    font-size: 10px;
+}
+.vediosforpopularin2026{
+transition: transform 0.3s; 
+}
+.vediosforpopularin2026-1:hover {
+    transform: scale(1.2);    
+   
+    
+}
+.vediosforpopularin2026-1{
+
+    width: 160px;
+    height: 240px;
+    border: 1px;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+
+
 
