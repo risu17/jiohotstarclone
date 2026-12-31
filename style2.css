@@ -48,12 +48,13 @@ border-radius: 50px;
 font-size: small;
 margin-left: 5px;
 margin-top: -10px;
-font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+font-family: Inter, sans-serif;
+background-color: rgba(167, 134, 95, 0.487);
 
 }
 
-.homeicon, .searcicon, .moviesicon,.tvicon,.profileicon,.categoryicon,.sportsicon{
-    color: azure;
+.homeicon, .searcicon, .moviesicon,.tvicon,.profilespace,.categoryicon,.sportsicon{
+   color: aliceblue;
     padding: 5px;
     margin-left:30px ;
     font-size: 22px;
@@ -125,9 +126,12 @@ a{
     opacity: 60px;
     color: gray;
 }
-.fa-solid fa-circle{
-    font-size: 10px;
-}
+
+
+
+/* Here we have code for Popular in 2026 and most Rewatched Section */
+
+
 .vediosforpopularin2026{
 transition: transform 0.3s; 
 }
@@ -148,3 +152,107 @@ transition: transform 0.3s;
 
 
 
+/* Here we Have code for Recommended section in Our code. */
+
+
+
+.recommended-india-won{
+    font-size: 20px;
+}
+
+.vediosforrecommended-india-won{
+width: 200px;
+display: flex;
+transition: transform 0.3s; 
+
+}
+
+vediosforrecommended-india-won a {
+    transition: transform 0.3s;
+}
+
+.vediosforrecommended-india-won a:hover {
+    transform: scale(1.1);
+    
+   
+}
+.vediosforcontinuewatching1{
+    width: 260px;
+    border: 1px;
+    border-radius: 10px;
+    padding: 5px;
+   
+    
+}
+.vediosforcontinuewatching1:hover {
+    transform: scale(1.1);    
+   
+    
+}
+
+.text-for-vedio-continuewatching{
+  font-family: Inter, sans-serif; 
+  color: aliceblue;
+  margin: 2px;
+ 
+}
+.subtittle-for-continuewathching{
+    opacity: 60px;
+    color: gray;
+}
+
+a{
+    text-decoration: none;
+
+}
+
+
+/* Here our code ends for Recommended Section. */
+
+
+
+/* this is code for text we use in link with link to describe the respective vedio */
+a{
+    text-decoration: none;
+
+}
+
+
+/* this css line Belongs to footer */
+
+footer{
+    display: flex;
+   
+    
+}
+.headinginfooter{
+
+color: aliceblue;
+padding-left: auto;
+font-size: 16px;
+font-family: Inter, sans-serif;
+margin-left: 100px;
+padding-left: 100px;
+
+}
+
+.textinfooter{
+    font-size: larger;
+    color: gray;
+    opacity: 70%;
+    padding-left: 100px;
+    margin-left: 100px;
+    font-family: Inter, sans-serif;
+    font-size: 14px;
+  
+}
+.textinfooter2{
+    font-size: 14px;
+    font-family: Inter, sans-serif;
+    color: gray;
+    margin-left:200px ;
+    margin-top: 50px;
+    
+}
+
+/* Here code ends for footer */
