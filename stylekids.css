@@ -1,0 +1,388 @@
+body{
+padding: 0px;
+margin: 0px;
+}
+
+.main1Page {
+background-color: rgba(0, 0, 0, 0.933);
+width: 100vw;
+height: 360vh;
+}
+.logomain{
+    width: 60px;
+    padding: 10px;
+    margin-top: 30px;
+    margin-left: 10px;
+}
+.leftbar{
+    border: 2px;
+    float: left;
+    width: 10%;
+    position: sticky; 
+    top: 0;
+    overflow: hidden; 
+            
+    
+}
+
+.rightbar{
+    float: right;
+    width: 97%;
+    margin-right: 10px;
+    margin-left: 10px;
+   margin-top: -650px;
+    
+}
+
+.Upgradebot{
+color:bisque;
+border: 1px solid bisque;
+padding: 3px;
+width: 74px;
+text-align: center;
+border-radius: 50px;
+font-size: small;
+margin-left: 5px;
+margin-top: -10px;
+font-family: Inter, sans-serif;
+background-color: rgba(167, 134, 95, 0.487);
+
+}
+
+.homeicon, .searcicon, .moviesicon,.tvicon,.profilespace,.categoryicon,.sportsicon{
+   color: aliceblue;
+    padding: 5px;
+    margin-left:30px ;
+    font-size: 22px;
+    margin-top: 30px;
+   
+}
+
+.homeicon{
+    margin-top:150px ;
+}
+
+.tittle{
+    color: white;
+    
+}
+.content{
+    margin-left: 70px;
+}
+.tittlefornameofsection{
+    font-size: 20px;
+}
+
+.vediosforcontinuewatching{
+width: 200px;
+display: flex;
+transition: transform 0.3s; 
+
+}
+.vediosforcontinuewatching1:hover {
+    transform: scale(1.1);    
+   
+    
+}
+.vediosforcontinuewatching a {
+    transition: transform 0.3s;
+}
+
+.vediosforcontinuewatching a:hover {
+    transform: scale(1.1);
+    
+   
+}
+.vediosformowgli{
+    width: 260px;
+    border: 1px;
+    border-radius: 10px;
+    padding: 5px;
+   
+    
+}
+/* this is code for text we use in link with link to describe the respective vedio */
+a{
+    text-decoration: none;
+
+}
+.text-for-vedio-continuewatching{
+  font-family: Inter, sans-serif; 
+  color: aliceblue;
+  margin: 2px;
+ 
+}
+.subtittle-for-continuewathching{
+    opacity: 60px;
+    color: gray;
+}
+
+
+
+/* Here we have code for Popular in 2026 and most Rewatched Section */
+
+
+.styleforvideoinkids{
+transition: transform 0.3s; 
+}
+.vediosfordesihits:hover {
+    transform: scale(1.2);    
+   
+    
+}
+.vediosfordesihits{
+
+    width: 160px;
+    height: 240px;
+    border: 1px;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+
+
+
+/* Here we Have code for Recommended section in Our code. */
+
+
+
+.recommended-india-won{
+    font-size: 20px;
+}
+
+.vediosforrecommended-india-won{
+width: 200px;
+display: flex;
+transition: transform 0.3s; 
+
+}
+
+vediosforrecommended-india-won a {
+    transition: transform 0.3s;
+}
+
+.vediosforrecommended-india-won a:hover {
+    transform: scale(1.1);
+    
+   
+}
+.vediosforcontinuewatching1{
+    width: 260px;
+    border: 1px;
+    border-radius: 10px;
+    padding: 5px;
+   
+    
+}
+.vediosforcontinuewatching1:hover {
+    transform: scale(1.1);    
+   
+    
+}
+
+.text-for-vedio-continuewatching{
+  font-family: Inter, sans-serif; 
+  color: aliceblue;
+  margin: 2px;
+ 
+}
+.subtittle-for-continuewathching{
+    opacity: 60px;
+    color: gray;
+}
+
+a{
+    text-decoration: none;
+
+}
+
+
+/* Here our code ends for Recommended Section. */
+
+
+
+/* this is code for text we use in link with link to describe the respective vedio */
+a{
+    text-decoration: none;
+
+}
+
+
+/* this css line Belongs to footer */
+
+footer{
+    display: flex;
+   
+    
+}
+.headinginfooter{
+
+color: aliceblue;
+padding-left: auto;
+font-size: 16px;
+font-family: Inter, sans-serif;
+margin-left: 100px;
+padding-left: 100px;
+
+}
+
+.textinfooter{
+    font-size: larger;
+    color: gray;
+    opacity: 70%;
+    padding-left: 100px;
+    margin-left: 100px;
+    font-family: Inter, sans-serif;
+    font-size: 14px;
+  
+}
+.textinfooter2{
+    font-size: 14px;
+    font-family: Inter, sans-serif;
+    color: gray;
+    margin-left:200px ;
+    margin-top: 50px;
+    
+}
+
+/* Here code ends for footer */
+
+
+/* here we have code for our main poster */
+
+
+.motupatluposter{
+
+width: 1400px;
+height: 800px;
+border: 1px;
+border-radius: 10px;
+margin-top: 100px;
+margin-left: 10px;
+
+
+}
+
+
+.textonposter{
+    margin-left: 100px;
+    margin-top: -400px;
+}
+
+.text-motupatlu{
+    width: 300px;
+}
+
+
+
+.basicinf-of-poster{
+    font-family: Inter, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: rgb(255, 255, 255);
+}
+
+.bio-of-poster{
+    font-family: Inter, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.84);
+    opacity: 1;
+}
+
+.aboutposter{
+    font-family: Inter, sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    color: rgb(255, 255, 255);
+    line-height: 24px;
+}
+
+.selectedlanguage{
+    border: 0px solid rgb(229, 231, 235);
+    border-radius: 100px;
+    font-family: Inter, sans-serif;
+    background-color: rgba(255, 255, 255, 0.08);
+    padding: 8px 16px;
+    font-size: 14px;
+    font-family: Inter, sans-serif;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.6);
+}
+.hindilanguage{
+    color: rgb(255, 255, 255);
+    font-family: Inter, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    
+}
+.languesforposter{
+    font-family: Inter, sans-serif;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.84);
+    font-weight: 600;
+    word-spacing: 10px;
+}
+.Watchnowbutton{
+    font-family: Inter, sans-serif;
+    font-size: 16px;
+    background-image: linear-gradient(92.7deg, rgb(20, 146, 255) 0%, rgb(8, 96, 196) 50%, rgb(235, 0, 102) 100%);
+    color: rgb(255, 255, 255);
+    font-weight: 600;
+    font-weight: 600;
+    border: 0px solid rgb(229, 231, 235);
+    border-radius: 8px;
+    text-align: center;
+    width: 320px;
+    height: 52px;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+    
+}
+
+
+
+
+.Watch{
+    float: left;
+}
+
+
+.move{
+    float: right;
+    display: flex;
+     margin-right: 50px;
+     position: relative;
+     margin-top: -60px;
+    
+}
+.vediosforsugg{
+    width: 80px;
+    padding: 5px;
+    border-radius: 10px;
+    transition: 0.3s;
+    
+}
+.vediosforsugg:hover{
+    transform: scale(1.1);
+}
+
+
+
+.vediosforsugg1{
+    width: 80px;
+    height: auto;
+    padding: 5px;
+    border: 2px solid white;
+    border-radius: 10px;
+    transition: 0.3s;
+    
+}
+.vediosforsugg1:hover{
+     transform: scale(1.1);
+}
+
+
